@@ -1,0 +1,161 @@
+Transaction_ID,User_ID,Amount,Transaction_Date,Payment_Mode,Status,Merchant_Name
+T1000,U002,75.75,,cash,,
+T1001,U001,25.5,,DebitCard,,paytm
+T1002,U005,250,,Credit Card,,
+T1003,U004,10,21-05-2024,upi,SUCCESS ,paytm
+T1004,U004,120.0,,,Pending,Amazon
+T1005,U003,75.75,,credit card,,
+T1006,U002,75.75,14-10-2024,credit card,fail,paytm
+T1007,U002,10,12/19/2024,Cash ,Pending,Paytm
+T1008,U006,25.5,,,,Flipkart
+T1009,U001,10,10/09/2024,credit card,Success,
+T1010,U001,75.75,08-08-2024,Credit Card,Pending,Amazon  
+T1011,U002,25.5,06-06-2024,DebitCard,pending,paytm
+T1012,U004,10,04/17/2024,DebitCard,Pending,BigBazaar
+T1013,U004,250,,upi,,paytm
+T1014,U001,25.5,07/27/2024,credit card,fail,
+T1015,U004,120.0,03/24/2024,UPI ,fail,paytm
+T1016,U006,75.75,01/13/2024,credit card,pending,Myntra 
+T1017,U004,100,07/29/2024,Cash ,SUCCESS ,BigBazaar
+T1018,U007,fifty,16-05-2024,UPI ,,
+T1019,U005,75.75,,Cash ,Failed,Flipkart
+T1020,U001,120.0,,,SUCCESS ,Myntra 
+T1021,U003,50,06/05/2024,,fail,BigBazaar
+T1022,U006,fifty,01/13/2024,upi,SUCCESS ,Amazon  
+T1023,,75.75,,Cash ,Pending,paytm
+T1024,U005,fifty,,upi,Pending,paytm
+T1025,U003,,,Credit Card,fail,Amazon
+T1026,U004,75.75,,credit card,,BigBazaar
+T1027,,25.5,,UPI ,fail,paytm
+T1028,U002,25.5,,UPI ,SUCCESS ,Amazon
+T1029,U002,,,upi,SUCCESS ,Amazon
+T1030,U006,250,,credit card,Pending,
+T1031,U002,,06-11-2024,DebitCard,,paytm
+T1032,,,10/22/2024,UPI ,Failed,Myntra 
+T1033,,fifty,,DebitCard,pending,Amazon  
+T1034,U005,10,09/23/2024,credit card,Failed,Myntra 
+T1035,U001,25.5,05-07-2024,DebitCard,fail,Myntra 
+T1036,U007,10,,Credit Card,SUCCESS ,paytm
+T1037,U002,,,Cash ,Failed,Paytm
+T1038,U006,250,,,,Flipkart
+T1039,U002,25.5,,,,Amazon
+T1040,U005,75.75,03/06/2024,upi,SUCCESS ,paytm
+T1041,,75.75,,Credit Card,Success,
+T1042,U004,75.75,,UPI ,Pending,Amazon
+T1043,U002,120.0,26-07-2024,upi,pending,Amazon  
+T1044,U001,fifty,05/26/2024,upi,SUCCESS ,Paytm
+T1045,U004,50,,,pending,Flipkart
+T1046,U005,,,credit card,,paytm
+T1047,U002,50,,UPI ,SUCCESS ,Amazon  
+T1048,U004,100,27-03-2024,upi,SUCCESS ,BigBazaar
+T1049,U002,fifty,,UPI ,pending,Paytm
+T1050,U006,75.75,,Cash ,,Myntra 
+T1051,U005,25.5,04/11/2024,credit card,,Paytm
+T1052,U007,fifty,01/24/2024,UPI ,pending,Amazon  
+T1053,,120.0,31-08-2024,DebitCard,Failed,paytm
+T1054,U003,25.5,07/31/2024,upi,SUCCESS ,Paytm
+T1055,,10,,DebitCard,Success,paytm
+T1056,,120.0,05/04/2024,credit card,Failed,
+T1057,U004,10,01-12-2024,Credit Card,fail,paytm
+T1058,U005,25.5,08/05/2024,DebitCard,fail,Amazon  
+T1059,U002,75.75,,upi,Pending,Flipkart
+T1060,U003,50,10/12/2024,upi,,
+T1061,U004,,08/21/2024,,Success,Flipkart
+T1062,U003,fifty,,credit card,,Paytm
+T1063,U007,fifty,,,,Myntra 
+T1064,U006,75.75,08/16/2024,upi,SUCCESS ,BigBazaar
+T1065,U005,,,Cash ,Success,Amazon  
+T1066,U004,10,,upi,fail,Flipkart
+T1067,,50,09/05/2024,,SUCCESS ,BigBazaar
+T1068,U001,,20-05-2024,,Success,Amazon
+T1069,U004,10,05/26/2024,credit card,pending,paytm
+T1070,U001,,,Credit Card,Failed,Flipkart
+T1071,,100,02/11/2024,Cash ,SUCCESS ,
+T1072,U006,fifty,,cash,,Amazon  
+T1073,U005,100,03/19/2024,upi,pending,paytm
+T1074,U002,,,Credit Card,Failed,BigBazaar
+T1075,U004,120.0,,credit card,Success,Amazon  
+T1076,,fifty,02/01/2024,UPI ,SUCCESS ,Flipkart
+T1077,U004,50,03-08-2024,Credit Card,,Myntra 
+T1078,U007,75.75,,upi,Pending,
+T1079,U006,100,,Credit Card,Pending,Amazon
+T1080,U007,75.75,08/02/2024,DebitCard,fail,Amazon  
+T1081,U003,10,,,pending,Myntra 
+T1082,U005,120.0,11-08-2024,,SUCCESS ,Flipkart
+T1083,U003,10,,upi,pending,
+T1084,U004,250,08/27/2024,DebitCard,Success,paytm
+T1085,U005,10,14-11-2024,Cash ,,BigBazaar
+T1086,U006,10,20-07-2024,,Pending,Flipkart
+T1087,U006,fifty,,credit card,,Paytm
+T1088,,120.0,08/24/2024,,pending,Amazon
+T1089,U004,120.0,,cash,,Amazon
+T1090,U003,50,,Cash ,fail,paytm
+T1091,U007,10,,cash,SUCCESS ,
+T1092,U002,120.0,,cash,Pending,Flipkart
+T1093,U001,25.5,11-02-2024,credit card,pending,Flipkart
+T1094,U002,50,,DebitCard,pending,Myntra 
+T1095,U003,25.5,24-04-2024,cash,,Paytm
+T1096,U003,25.5,29-11-2024,Cash ,SUCCESS ,BigBazaar
+T1097,U006,75.75,06-05-2024,,,
+T1098,U002,,03/19/2024,upi,fail,Amazon  
+T1099,U006,25.5,05-03-2024,Cash ,Success,BigBazaar
+T1100,U006,75.75,,Credit Card,fail,Paytm
+T1101,U007,10,,,Success,BigBazaar
+T1102,U005,25.5,26-03-2024,credit card,Failed,Flipkart
+T1103,U001,,24-03-2024,cash,pending,
+T1104,U002,120.0,,upi,pending,BigBazaar
+T1105,U005,250,,cash,Pending,paytm
+T1106,,100,22-07-2024,credit card,Failed,Amazon
+T1107,U002,75.75,12/19/2024,Cash ,pending,Amazon  
+T1108,U005,250,,Credit Card,Success,Myntra 
+T1109,U006,75.75,16-12-2024,,SUCCESS ,
+T1110,U003,100,,Cash ,Success,
+T1111,U007,,,Credit Card,,Myntra 
+T1112,U001,50,,UPI ,pending,Amazon  
+T1113,U005,100,,cash,pending,Flipkart
+T1114,U003,fifty,,,,Amazon  
+T1115,U002,250,08/23/2024,,Success,Amazon  
+T1116,U005,25.5,,Credit Card,SUCCESS ,Amazon
+T1117,U004,10,,UPI ,Failed,BigBazaar
+T1118,U003,fifty,,upi,pending,paytm
+T1119,,25.5,14-06-2024,DebitCard,Pending,Myntra 
+T1120,U003,25.5,08/18/2024,upi,Success,Flipkart
+T1121,U001,120.0,,,Success,
+T1122,,75.75,,,Pending,Flipkart
+T1123,U007,120.0,,credit card,,Myntra 
+T1124,U001,100,,Credit Card,Success,Amazon
+T1125,U002,50,,UPI ,Pending,Amazon
+T1126,,250,01/06/2024,DebitCard,Pending,Amazon  
+T1127,U005,25.5,,upi,Pending,Myntra 
+T1128,U004,75.75,10/11/2024,Credit Card,SUCCESS ,Paytm
+T1129,U001,250,,Cash ,Failed,Myntra 
+T1130,U004,100,17-08-2024,credit card,Failed,Flipkart
+T1131,U002,50,,UPI ,fail,Myntra 
+T1132,U002,fifty,,credit card,SUCCESS ,Myntra 
+T1133,U007,120.0,,,fail,Myntra 
+T1134,U002,100,,credit card,pending,Amazon  
+T1135,U003,120.0,,DebitCard,,Paytm
+T1136,U003,10,,,Failed,Amazon
+T1137,U007,120.0,,upi,Failed,paytm
+T1138,U003,100,03/02/2024,upi,Failed,Paytm
+T1139,U005,25.5,03/02/2024,Cash ,Success,Paytm
+T1140,U006,50,,,fail,paytm
+T1141,U004,100,,,,Paytm
+T1142,U004,25.5,,UPI ,SUCCESS ,Flipkart
+T1143,U005,25.5,07/03/2024,,fail,Amazon
+T1144,U006,120.0,01/08/2024,DebitCard,pending,Paytm
+T1145,,50,20-05-2024,Cash ,Failed,Amazon
+T1146,U007,100,05/29/2024,UPI ,SUCCESS ,Amazon  
+T1147,U007,100,22-11-2024,DebitCard,fail,Myntra 
+T1148,U002,75.75,,credit card,Failed,Amazon  
+T1149,U004,250,,upi,Failed,Amazon
+T1073,U005,100,03/19/2024,upi,pending,paytm
+T1018,U007,fifty,16-05-2024,UPI ,,
+T1118,U003,fifty,,upi,pending,paytm
+T1078,U007,75.75,,upi,Pending,
+T1076,,fifty,02/01/2024,UPI ,SUCCESS ,Flipkart
+T1031,U002,,06-11-2024,DebitCard,,paytm
+T1064,U006,75.75,08/16/2024,upi,SUCCESS ,BigBazaar
+T1141,U004,100,,,,Paytm
+T1068,U001,,20-05-2024,,Success,Amazon
+T1082,U005,120.0,11-08-2024,,SUCCESS ,Flipkart
